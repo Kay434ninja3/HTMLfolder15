@@ -1,0 +1,22 @@
+        body{
+            background-color: rgb(6, 6, 6);
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+
+        h1{
+            color: white;
+            font-size: 50px;
+        }
+        p{
+            color: white;
+            font-weight: bold;
+        }
+        .p2{
+            color: rgb(145, 144, 144);
+        }
+        .all{
+            border: 1px solid white;
+            width: 400px;
+            height: 500px;
+            padding: 0px;
+        }
